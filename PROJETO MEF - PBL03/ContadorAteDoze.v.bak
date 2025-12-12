@@ -1,0 +1,7 @@
+module ContadorAteDoze(S, Btn);
+	input Btn;
+	output [3:0]S;
+
+
+
+endmodule

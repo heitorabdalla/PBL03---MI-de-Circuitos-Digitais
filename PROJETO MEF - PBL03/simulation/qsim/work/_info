@@ -1,0 +1,562 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/onysi/Downloads/DoubleDabble/DoubleDabble/simulation/qsim
+vAdder4Bits
+Z1 !s110 1763077054
+!i10b 1
+!s100 SHHTDM]BI4Y3XQlI@WGCT0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ibi1T?CFQ0bAN`AR5n4B5`2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1763077053
+Z5 8DDDisplay.vo
+Z6 FDDDisplay.vo
+!i122 16
+L0 32 493
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1763077054.000000
+Z9 !s107 DDDisplay.vo|
+Z10 !s90 -work|work|DDDisplay.vo|
+!i113 1
+Z11 o-work work
+Z12 tCvgOpt 0
+n@adder4@bits
+vAdder4Bits_vlg_vec_tst
+R1
+!i10b 1
+!s100 WF;jC:d0MjZWinLCJTXd12
+R2
+IG>l7XmI<YJ0Ua<;0dn>:Y2
+R3
+R0
+R4
+Z13 8Waveform.vwf.vt
+Z14 FWaveform.vwf.vt
+!i122 17
+L0 30 24
+R7
+r1
+!s85 0
+31
+R8
+Z15 !s107 Waveform.vwf.vt|
+Z16 !s90 -work|work|Waveform.vwf.vt|
+!i113 1
+R11
+R12
+n@adder4@bits_vlg_vec_tst
+vComparador
+Z17 !s110 1763076445
+!i10b 1
+!s100 Ud>4L`h2Y8VJ^7jjdgeam1
+R2
+IGl6VYc8odS[S2jf:AgYf]1
+R3
+R0
+w1763076444
+R5
+R6
+!i122 8
+L0 32 223
+R7
+r1
+!s85 0
+31
+Z18 !s108 1763076445.000000
+R9
+R10
+!i113 1
+R11
+R12
+n@comparador
+vComparador_vlg_vec_tst
+R17
+!i10b 1
+!s100 4M8<dSc:]OdfS3U^L=JN?0
+R2
+IC3@@db?C;n;:[3e<CF]El3
+R3
+R0
+w1763076443
+8ComparadorTeste.vwf.vt
+FComparadorTeste.vwf.vt
+!i122 9
+L0 30 50
+R7
+r1
+!s85 0
+31
+R18
+!s107 ComparadorTeste.vwf.vt|
+!s90 -work|work|ComparadorTeste.vwf.vt|
+!i113 1
+R11
+R12
+n@comparador_vlg_vec_tst
+vContadorAteDez
+Z19 !s110 1765234442
+!i10b 1
+!s100 Y=:61EPL5n;ZjMaJzBDbi1
+R2
+IW8JMMTY2^z5le^Eeb5_M32
+R3
+Z20 dC:/Users/onysi/Downloads/Contador/simulation/qsim
+w1765234441
+R5
+R6
+!i122 70
+L0 32 674
+R7
+r1
+!s85 0
+31
+Z21 !s108 1765234442.000000
+R9
+R10
+!i113 1
+R11
+R12
+n@contador@ate@dez
+vContadorAteDez_vlg_vec_tst
+R19
+!i10b 1
+!s100 Wz:>7`Pl==EDNF@52mUGW0
+R2
+InDgF@U6m095CHeY`:`JN?0
+R3
+R20
+w1765234440
+8ContadorAteDezTesteVWF.vwf.vt
+FContadorAteDezTesteVWF.vwf.vt
+!i122 71
+L0 30 28
+R7
+r1
+!s85 0
+31
+R21
+!s107 ContadorAteDezTesteVWF.vwf.vt|
+!s90 -work|work|ContadorAteDezTesteVWF.vwf.vt|
+!i113 1
+R11
+R12
+n@contador@ate@dez_vlg_vec_tst
+vContadorAteDoze
+Z22 !s110 1764200570
+!i10b 1
+!s100 g:LK7D4_8UONUJ][JEKmd0
+R2
+IJaCV4S?KTQDaDzbRmFzXY0
+R3
+R20
+w1764200569
+R5
+R6
+!i122 54
+L0 32 417
+R7
+r1
+!s85 0
+31
+Z23 !s108 1764200570.000000
+R9
+R10
+!i113 1
+R11
+R12
+n@contador@ate@doze
+vContadorAteDoze_vlg_vec_tst
+R22
+!i10b 1
+!s100 NG^iX`gj[C<N^5[;:z00E0
+R2
+IBigIS7<Q4;LJHRQ9cV0DX0
+R3
+R20
+w1764200568
+8Waveform1.vwf.vt
+FWaveform1.vwf.vt
+!i122 55
+L0 30 42
+R7
+r1
+!s85 0
+31
+R23
+!s107 Waveform1.vwf.vt|
+!s90 -work|work|Waveform1.vwf.vt|
+!i113 1
+R11
+R12
+n@contador@ate@doze_vlg_vec_tst
+vContadorDecrescente
+Z24 !s110 1765376270
+!i10b 1
+!s100 NfXPX@N9WagGSDJbk9jSR0
+R2
+IL8Yi03eC7O5?:`QHg9?FS1
+R3
+Z25 dC:/Users/onysi/Downloads/FUNCIONANDO/Contador/simulation/qsim
+w1765376268
+R5
+R6
+!i122 148
+L0 32 1803
+R7
+r1
+!s85 0
+31
+Z26 !s108 1765376270.000000
+R9
+R10
+!i113 1
+R11
+R12
+n@contador@decrescente
+vContadorDecrescente_vlg_vec_tst
+R24
+!i10b 1
+!s100 37_M>TSH7KJR@ZRBNBBe30
+R2
+I=W`6_QU6AdW592nKzoMP82
+R3
+R25
+w1765376267
+Z27 8Vedacao.vwf.vt
+Z28 FVedacao.vwf.vt
+!i122 149
+L0 30 26
+R7
+r1
+!s85 0
+31
+R26
+!s107 Vedacao.vwf.vt|
+Z29 !s90 -work|work|Vedacao.vwf.vt|
+!i113 1
+R11
+R12
+n@contador@decrescente_vlg_vec_tst
+vControle
+Z30 !s110 1763076675
+!i10b 1
+!s100 aSg<EXz^Zl1ibOio?O1Fo3
+R2
+IST4OCHX=`7SK=OmjEE`Wk3
+R3
+R0
+w1763076674
+R5
+R6
+!i122 10
+L0 32 402
+R7
+r1
+!s85 0
+31
+Z31 !s108 1763076675.000000
+R9
+R10
+!i113 1
+R11
+R12
+n@controle
+vControle_vlg_vec_tst
+R30
+!i10b 1
+!s100 Ag[OVX2V3oJhk<GKNV`_M1
+R2
+IgD]Z7>XJVJA[YfN9BUMC43
+R3
+R0
+w1763076673
+8ControleMUX.vwf.vt
+FControleMUX.vwf.vt
+!i122 11
+L0 30 70
+R7
+r1
+!s85 0
+31
+R31
+!s107 ControleMUX.vwf.vt|
+!s90 -work|work|ControleMUX.vwf.vt|
+!i113 1
+R11
+R12
+n@controle_vlg_vec_tst
+vCQ
+Z32 !s110 1765239975
+!i10b 1
+!s100 iZk2Cn0gkW05`Y?j9;EP50
+R2
+IBRjSDkW8<6g;nnC<cdm=a2
+R3
+R20
+Z33 w1765239974
+R5
+R6
+!i122 100
+L0 32 484
+R7
+r1
+!s85 0
+31
+Z34 !s108 1765239975.000000
+R9
+R10
+!i113 1
+R11
+R12
+n@c@q
+vCQ_vlg_vec_tst
+R32
+!i10b 1
+!s100 hbY;jzCcQEJ8OF;KieeWa1
+R2
+ISfe[MSkbBlhHU@:H_IUeW0
+R3
+R20
+R33
+8CQTeste.vwf.vt
+FCQTeste.vwf.vt
+!i122 101
+Z35 L0 30 74
+R7
+r1
+!s85 0
+31
+R34
+!s107 CQTeste.vwf.vt|
+!s90 -work|work|CQTeste.vwf.vt|
+!i113 1
+R11
+R12
+n@c@q_vlg_vec_tst
+vDispenser
+Z36 !s110 1765237588
+!i10b 1
+!s100 5YW3Id1b1mY<IjGieeFjm3
+R2
+I2@S[`3GX?_74eS]f2M3AO1
+R3
+R20
+Z37 w1765237587
+R5
+R6
+!i122 90
+L0 32 993
+R7
+r1
+!s85 0
+31
+Z38 !s108 1765237588.000000
+R9
+R10
+!i113 1
+R11
+R12
+n@dispenser
+vDispenser_vlg_vec_tst
+R36
+!i10b 1
+!s100 ]jGIggDT?7Wg]jCbabadd1
+R2
+In6119UlCee:gmS><FLF[80
+R3
+R20
+R37
+8DispenserTeste.vwf.vt
+FDispenserTeste.vwf.vt
+!i122 91
+L0 30 55
+R7
+r1
+!s85 0
+31
+R38
+!s107 DispenserTeste.vwf.vt|
+!s90 -work|work|DispenserTeste.vwf.vt|
+!i113 1
+R11
+R12
+n@dispenser_vlg_vec_tst
+vDoubleDabble
+!s110 1763080370
+!i10b 1
+!s100 Jm=@6H^jT0GIff:KL6NA70
+R2
+IzzEmb0]4[HeCLC==83X8i2
+R3
+R0
+Z39 w1763080369
+R5
+R6
+!i122 46
+L0 32 2012
+R7
+r1
+!s85 0
+31
+Z40 !s108 1763080370.000000
+R9
+R10
+!i113 1
+R11
+R12
+n@double@dabble
+vDoubleDabble_vlg_vec_tst
+!s110 1763080371
+!i10b 1
+!s100 `ASC>QCAV5dTQzLZ569N51
+R2
+Ic[=88QUabOgXF>nlXfB160
+R3
+R0
+R39
+R13
+R14
+!i122 47
+L0 30 92
+R7
+r1
+!s85 0
+31
+R40
+R15
+R16
+!i113 1
+R11
+R12
+n@double@dabble_vlg_vec_tst
+vEnchimento
+Z41 !s110 1765372022
+!i10b 1
+!s100 cJY23^JRW=`1k=`=JH;N[0
+R2
+IRXgY_n<KcVBDGWQ@<CLX61
+R3
+R25
+w1765372021
+R5
+R6
+!i122 106
+L0 32 428
+R7
+r1
+!s85 0
+31
+Z42 !s108 1765372022.000000
+R9
+R10
+!i113 1
+R11
+R12
+n@enchimento
+vEnchimento_vlg_vec_tst
+R41
+!i10b 1
+!s100 7`F?iHLl?=^`5]njS<c<71
+R2
+I=a:4MH>NgfLF=3ARN9TT70
+R3
+R25
+w1765372020
+8Enchimento.vwf.vt
+FEnchimento.vwf.vt
+!i122 107
+L0 30 59
+R7
+r1
+!s85 0
+31
+R42
+!s107 Enchimento.vwf.vt|
+!s90 -work|work|Enchimento.vwf.vt|
+!i113 1
+R11
+R12
+n@enchimento_vlg_vec_tst
+vhard_block
+Z43 !s110 1765377008
+!i10b 1
+!s100 >ZmAd3F8Af392HE@WYODg3
+R2
+Iifnzj8oK7EGX79fBj9VKi2
+R3
+R25
+Z44 w1765377004
+R5
+R6
+!i122 158
+L0 2481 45
+R7
+r1
+!s85 0
+31
+Z45 !s108 1765377008.000000
+R9
+R10
+!i113 1
+R11
+R12
+vVedacao
+R43
+!i10b 1
+!s100 :5za1<KfkmC@5g7AoZbb92
+R2
+Id?Z5gWOeXi1D11LXI[g8K1
+R3
+R25
+R44
+R5
+R6
+!i122 158
+L0 32 2448
+R7
+r1
+!s85 0
+31
+R45
+R9
+R10
+!i113 1
+R11
+R12
+n@vedacao
+vVedacao_vlg_vec_tst
+!s110 1765377009
+!i10b 1
+!s100 jO8Dz=0n1YhihcJVKf`Ae2
+R2
+I=G]gjN`6eYZ;IW06B[RIH1
+R3
+R25
+w1765377002
+R27
+R28
+!i122 159
+R35
+R7
+r1
+!s85 0
+31
+!s108 1765377009.000000
+Z46 !s107 Vedacao.vwf.vt|
+R29
+!i113 1
+R11
+R12
+n@vedacao_vlg_vec_tst

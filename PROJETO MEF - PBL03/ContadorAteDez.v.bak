@@ -1,0 +1,38 @@
+module ContadorAteDez();
+
+	FlipFlopD FFD0(
+	.clk(Btn),
+	.d(D0),
+	.q(S[0]));
+	
+	FlipFlopD FFD1(
+	.clk(Btn),
+	.d(D1),
+	.q(S[1]));
+	
+	FlipFlopD FFD2(
+	.clk(Btn),
+	.d(D2),
+	.q(S[2]));
+	
+	FlipFlopD FFD3(
+	.clk(Btn),
+	.d(D3),
+	.q(S[3]));
+	
+	// Logica D3
+	and And0(T[0], S[3], ~S[1]);
+	and And1(T[1], S[2], S[1], S[0]);
+	or Or0(D3, T[1], T[0]);
+
+	// Logica D2
+	and And2(T[2], S[2], ~S[1]);
+	and And3(T[3], S[2], ~S[0]);
+	and And4(T[4], ~S[2], S[1], S[0]);
+	or Or1(D2, T[2], T[3], T[4]);
+	
+	// Logica D1
+	
+	// Logica D0
+
+endmodule

@@ -1,0 +1,11 @@
+module SegmentsDisplay(a, b, c, d, e, f, g, Ent);
+	input [3:0] Ent;
+	output a, b, c, d, e, f, g;
+	
+	and And0(T[0], ~Ent[3], ~Ent[2], ~Ent[1], Ent[0]);
+	and And1(T[1], Ent[2], ~Ent[1], ~Ent[0]);
+	
+	or Or0(a, T[0], T[1]);
+
+
+endmodule

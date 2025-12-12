@@ -1,0 +1,5689 @@
+|main
+StartStop => StartStop.IN1
+Clk => Clk.IN2
+GExiste => comb.IN0
+Cheia => Cheia.IN1
+Aprovado => Aprovado.IN1
+Reprovado => Reprovado.IN1
+Rst => GlobalReset.IN1
+Rst => _.IN1
+AddRolha => AddRolha.IN1
+Enchendo << Enchimento:Processo0.Enchendo
+Motor << Motor.DB_MAX_OUTPUT_PORT_TYPE
+Alarme << Vedacao:Processo1.isZero
+Descarte << CQ:Processo2.descarte
+Garrafa << Garrafa.DB_MAX_OUTPUT_PORT_TYPE
+Abilitado << Abilitado.DB_MAX_OUTPUT_PORT_TYPE
+a[0] << SegmentsDisplay:Disp0UNI.a
+a[1] << SegmentsDisplay:Disp0DEZ.a
+a[2] << SegmentsDisplay:Disp1UNI.a
+a[3] << SegmentsDisplay:Disp1DEZ.a
+a[4] << SegmentsDisplay:Disp2UNI.a
+a[5] << SegmentsDisplay:Disp2DEZ.a
+b[0] << SegmentsDisplay:Disp0UNI.b
+b[1] << SegmentsDisplay:Disp0DEZ.b
+b[2] << SegmentsDisplay:Disp1UNI.b
+b[3] << SegmentsDisplay:Disp1DEZ.b
+b[4] << SegmentsDisplay:Disp2UNI.b
+b[5] << SegmentsDisplay:Disp2DEZ.b
+c[0] << SegmentsDisplay:Disp0UNI.c
+c[1] << SegmentsDisplay:Disp0DEZ.c
+c[2] << SegmentsDisplay:Disp1UNI.c
+c[3] << SegmentsDisplay:Disp1DEZ.c
+c[4] << SegmentsDisplay:Disp2UNI.c
+c[5] << SegmentsDisplay:Disp2DEZ.c
+d[0] << SegmentsDisplay:Disp0UNI.d
+d[1] << SegmentsDisplay:Disp0DEZ.d
+d[2] << SegmentsDisplay:Disp1UNI.d
+d[3] << SegmentsDisplay:Disp1DEZ.d
+d[4] << SegmentsDisplay:Disp2UNI.d
+d[5] << SegmentsDisplay:Disp2DEZ.d
+e[0] << SegmentsDisplay:Disp0UNI.e
+e[1] << SegmentsDisplay:Disp0DEZ.e
+e[2] << SegmentsDisplay:Disp1UNI.e
+e[3] << SegmentsDisplay:Disp1DEZ.e
+e[4] << SegmentsDisplay:Disp2UNI.e
+e[5] << SegmentsDisplay:Disp2DEZ.e
+f[0] << SegmentsDisplay:Disp0UNI.f
+f[1] << SegmentsDisplay:Disp0DEZ.f
+f[2] << SegmentsDisplay:Disp1UNI.f
+f[3] << SegmentsDisplay:Disp1DEZ.f
+f[4] << SegmentsDisplay:Disp2UNI.f
+f[5] << SegmentsDisplay:Disp2DEZ.f
+g[0] << SegmentsDisplay:Disp0UNI.g
+g[1] << SegmentsDisplay:Disp0DEZ.g
+g[2] << SegmentsDisplay:Disp1UNI.g
+g[3] << SegmentsDisplay:Disp1DEZ.g
+g[4] << SegmentsDisplay:Disp2UNI.g
+g[5] << SegmentsDisplay:Disp2DEZ.g
+
+
+|main|FlipFlopJK:MemoriaDaGarrafa
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Divisor50MHz:div
+clk => clk.IN1
+saida <= W[22].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Divisor50MHz:div|FlipFlopD:F0
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F1
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F2
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F3
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F4
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F5
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F6
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F7
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F8
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F9
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F10
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F11
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F12
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F13
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F14
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F15
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F16
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F17
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F18
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F19
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F20
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F21
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F22
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Divisor50MHz:div|FlipFlopD:F23
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc
+clk => clk.IN1
+btn_in => btn_in.IN1
+btn_out <= Saida.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ
+clk => clk.IN1
+saida <= W[22].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F0
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F1
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F2
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F3
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F4
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F5
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F6
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F7
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F8
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F9
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F10
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F11
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F12
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F13
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F14
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F15
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F16
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F17
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F18
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F19
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F20
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F21
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F22
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|Divisor50MHz:DivisorHZ|FlipFlopD:F23
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|FlipFlopD:FF0
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Debouncer:Dbc|FlipFlopD:FF1
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|FlipFlopJK:LigarSistemas
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Enchimento:Processo0
+Enchendo <= Enchendo.DB_MAX_OUTPUT_PORT_TYPE
+Finalizado <= FlipFlopJK:FF1.Q
+rst => rst.IN3
+GExists => J0.IN1
+GExists => J1.IN1
+GExists => Enchendo.IN1
+GExists => comb.IN0
+GExists => K0.IN1
+GExists => _.IN1
+Sensor => comb.IN1
+Clk => Clk.IN3
+
+
+|main|Enchimento:Processo0|FlipFlopJK:Cheio
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Enchimento:Processo0|FlipFlopJK:FF0
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Enchimento:Processo0|FlipFlopJK:FF1
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1
+AtivaCQ <= AtivaCQ.DB_MAX_OUTPUT_PORT_TYPE
+isZero <= Equal0.DB_MAX_OUTPUT_PORT_TYPE
+QtdRolhas[0] <= ContadorDecrescente:ContInterno.S
+QtdRolhas[1] <= ContadorDecrescente:ContInterno.S
+QtdRolhas[2] <= ContadorDecrescente:ContInterno.S
+QtdRolhas[3] <= ContadorDecrescente:ContInterno.S
+QtdRolhas[4] <= ContadorDecrescente:ContInterno.S
+QtdRolhas[5] <= ContadorDecrescente:ContInterno.S
+QtdRolhas[6] <= ContadorDecrescente:ContInterno.S
+rst => rst.IN3
+StartStop => ~NO_FANOUT~
+Vedar => Vedar.IN1
+add => add.IN2
+Clk => Clk.IN4
+
+
+|main|Vedacao:Processo1|ContadorDecrescente:ContInterno
+botao => Btn_atual.DATAIN
+somaUm => SmU_atual.DATAIN
+clk => clk.IN7
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+P[0] => PreAND.DATAB
+P[0] => ClrAND.DATAB
+P[1] => PreAND.DATAB
+P[1] => ClrAND.DATAB
+P[2] => PreAND.DATAB
+P[2] => ClrAND.DATAB
+P[3] => PreAND.DATAB
+P[3] => ClrAND.DATAB
+P[4] => PreAND.DATAB
+P[4] => ClrAND.DATAB
+P[5] => PreAND.DATAB
+P[5] => ClrAND.DATAB
+P[6] => PreAND.DATAB
+P[6] => ClrAND.DATAB
+S[0] <= FlipFlopJK:FFJK0.Q
+S[1] <= FlipFlopJK:FFJK1.Q
+S[2] <= FlipFlopJK:FFJK2.Q
+S[3] <= FlipFlopJK:FFJK3.Q
+S[4] <= FlipFlopJK:FFJK4.Q
+S[5] <= FlipFlopJK:FFJK5.Q
+S[6] <= FlipFlopJK:FFJK6.Q
+
+
+|main|Vedacao:Processo1|ContadorDecrescente:ContInterno|FlipFlopJK:FFJK0
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|ContadorDecrescente:ContInterno|FlipFlopJK:FFJK1
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|ContadorDecrescente:ContInterno|FlipFlopJK:FFJK2
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|ContadorDecrescente:ContInterno|FlipFlopJK:FFJK3
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|ContadorDecrescente:ContInterno|FlipFlopJK:FFJK4
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|ContadorDecrescente:ContInterno|FlipFlopJK:FFJK5
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|ContadorDecrescente:ContInterno|FlipFlopJK:FFJK6
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|FlipFlopJK:FF0
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|FlipFlopJK:FF1
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|Dispenser:ds1
+Qtdd[0] <= ContadorDecrescente:ArmazemDeRolhas.S
+Qtdd[1] <= ContadorDecrescente:ArmazemDeRolhas.S
+Qtdd[2] <= ContadorDecrescente:ArmazemDeRolhas.S
+Qtdd[3] <= ContadorDecrescente:ArmazemDeRolhas.S
+Qtdd[4] <= ContadorDecrescente:ArmazemDeRolhas.S
+Qtdd[5] <= ContadorDecrescente:ArmazemDeRolhas.S
+Qtdd[6] <= ContadorDecrescente:ArmazemDeRolhas.S
+Clk => Clk.IN1
+Decresce => Cont.IN1
+rst => rst.IN5
+DAPUM => diminuir.IN1
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|FlipFlopD:FF0
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|FlipFlopD:FF1
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|FlipFlopD:FF2
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|FlipFlopD:FF3
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|ContadorDecrescente:ArmazemDeRolhas
+botao => Btn_atual.DATAIN
+somaUm => SmU_atual.DATAIN
+clk => clk.IN7
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => PreAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+PL => ClrAND.OUTPUTSELECT
+P[0] => PreAND.DATAB
+P[0] => ClrAND.DATAB
+P[1] => PreAND.DATAB
+P[1] => ClrAND.DATAB
+P[2] => PreAND.DATAB
+P[2] => ClrAND.DATAB
+P[3] => PreAND.DATAB
+P[3] => ClrAND.DATAB
+P[4] => PreAND.DATAB
+P[4] => ClrAND.DATAB
+P[5] => PreAND.DATAB
+P[5] => ClrAND.DATAB
+P[6] => PreAND.DATAB
+P[6] => ClrAND.DATAB
+S[0] <= FlipFlopJK:FFJK0.Q
+S[1] <= FlipFlopJK:FFJK1.Q
+S[2] <= FlipFlopJK:FFJK2.Q
+S[3] <= FlipFlopJK:FFJK3.Q
+S[4] <= FlipFlopJK:FFJK4.Q
+S[5] <= FlipFlopJK:FFJK5.Q
+S[6] <= FlipFlopJK:FFJK6.Q
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|ContadorDecrescente:ArmazemDeRolhas|FlipFlopJK:FFJK0
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|ContadorDecrescente:ArmazemDeRolhas|FlipFlopJK:FFJK1
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|ContadorDecrescente:ArmazemDeRolhas|FlipFlopJK:FFJK2
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|ContadorDecrescente:ArmazemDeRolhas|FlipFlopJK:FFJK3
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|ContadorDecrescente:ArmazemDeRolhas|FlipFlopJK:FFJK4
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|ContadorDecrescente:ArmazemDeRolhas|FlipFlopJK:FFJK5
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|Vedacao:Processo1|Dispenser:ds1|ContadorDecrescente:ArmazemDeRolhas|FlipFlopJK:FFJK6
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|CQ:Processo2
+finalizado <= finalizado.DB_MAX_OUTPUT_PORT_TYPE
+descarte <= descarte.DB_MAX_OUTPUT_PORT_TYPE
+pulso => FFD0.IN0
+aprovar => finalizado.IN0
+aprovar => J0.IN0
+aprovar => J1.IN0
+aprovar => K0.IN0
+desaprovado => descarte.IN0
+desaprovado => K0.IN1
+desaprovado => J1.IN1
+desaprovado => J0.IN1
+Clk => Clk.IN3
+rst => rst.IN3
+
+
+|main|CQ:Processo2|FlipFlopD:FF0
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|CQ:Processo2|FlipFlopJK:FF1
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|CQ:Processo2|FlipFlopJK:FF2
+CLK => Q_BAR~reg0.CLK
+CLK => Q~reg0.CLK
+J => Mux0.IN3
+J => Mux1.IN3
+K => Mux0.IN4
+K => Mux1.IN4
+PRE => Q_BAR~reg0.ACLR
+PRE => Q~reg0.PRESET
+PRE => Q.IN0
+CLR => Q.IN1
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q_BAR <= Q_BAR~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|ContadorAteDez:ContGrrf
+S[0] <= FlipFlopD:FFD0.q
+S[1] <= FlipFlopD:FFD1.q
+S[2] <= FlipFlopD:FFD2.q
+S[3] <= FlipFlopD:FFD3.q
+Unid[0] <= FlipFlopD:FFDZ0.q
+Unid[1] <= FlipFlopD:FFDZ1.q
+Unid[2] <= FlipFlopD:FFDZ2.q
+Unid[3] <= FlipFlopD:FFDZ3.q
+Btn => Btn.IN4
+rst => rst.IN8
+
+
+|main|ContadorAteDez:ContGrrf|FlipFlopD:FFD0
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|ContadorAteDez:ContGrrf|FlipFlopD:FFD1
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|ContadorAteDez:ContGrrf|FlipFlopD:FFD2
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|ContadorAteDez:ContGrrf|FlipFlopD:FFD3
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|ContadorAteDez:ContGrrf|FlipFlopD:FFDZ0
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|ContadorAteDez:ContGrrf|FlipFlopD:FFDZ1
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|ContadorAteDez:ContGrrf|FlipFlopD:FFDZ2
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|ContadorAteDez:ContGrrf|FlipFlopD:FFDZ3
+clk => q~reg0.CLK
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rst => q~reg0.ACLR
+
+
+|main|DoubleDabble:ConversorR
+Unidades[0] <= Controle:CTRLUNI7.S
+Unidades[1] <= Controle:CTRLUNI7.S
+Unidades[2] <= Controle:CTRLUNI7.S
+Unidades[3] <= Controle:CTRLUNI7.S
+Dezenas[0] <= Controle:CTRLDEZ7.S
+Dezenas[1] <= Controle:CTRLDEZ7.S
+Dezenas[2] <= Controle:CTRLDEZ7.S
+Dezenas[3] <= Controle:CTRLDEZ7.S
+Binary[0] => Binary[0].IN2
+Binary[1] => Binary[1].IN3
+Binary[2] => Binary[2].IN3
+Binary[3] => Binary[3].IN3
+Binary[4] => Binary[4].IN3
+Binary[5] => Binary[5].IN3
+Binary[6] => Binary[6].IN3
+Binary[7] => Binary[7].IN3
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI0
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI0|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI0|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI0|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI0|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:UNI0
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLUNI0
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI1
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI1|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI1|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI1|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI1|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:UNI1
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLUNI1
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI2
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI2|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI2|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI2|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI2|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:UNI2
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLUNI2
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI3
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI3|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI3|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI3|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI3|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:UNI3
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLUNI3
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI4
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI4|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI4|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI4|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI4|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:UNI4
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLUNI4
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI5
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI5|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI5|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI5|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI5|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:UNI5
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLUNI5
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI6
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI6|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI6|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI6|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI6|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:UNI6
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLUNI6
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI7
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI7|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI7|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI7|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:AUNI7|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLUNI7
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ0
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ0|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ0|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ0|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ0|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:DEZ0
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLDEZ0
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ1
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ1|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ1|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ1|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ1|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:DEZ1
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLDEZ1
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ2
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ2|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ2|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ2|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ2|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:DEZ2
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLDEZ2
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ3
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ3|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ3|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ3|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ3|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:DEZ3
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLDEZ3
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ4
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ4|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ4|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ4|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ4|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:DEZ4
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLDEZ4
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ5
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ5|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ5|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ5|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ5|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:DEZ5
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLDEZ5
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ6
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ6|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ6|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ6|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ6|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Comparador:DEZ6
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLDEZ6
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ7
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ7|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ7|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ7|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Adder4Bits:ADEZ7|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorR|Controle:CTRLDEZ7
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|SegmentsDisplay:Disp0UNI
+a <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+b <= And2.DB_MAX_OUTPUT_PORT_TYPE
+c <= And3.DB_MAX_OUTPUT_PORT_TYPE
+d <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+e <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+f <= Or4.DB_MAX_OUTPUT_PORT_TYPE
+g <= Or5.DB_MAX_OUTPUT_PORT_TYPE
+Ent[0] => And0.IN0
+Ent[0] => Xor0.IN0
+Ent[0] => Xnor0.IN0
+Ent[0] => Or2.IN1
+Ent[0] => Or3.IN0
+Ent[0] => And7.IN0
+Ent[0] => And9.IN0
+Ent[0] => And1.IN0
+Ent[0] => And3.IN0
+Ent[1] => Xor0.IN1
+Ent[1] => And3.IN1
+Ent[1] => Xnor0.IN1
+Ent[1] => And6.IN1
+Ent[1] => And9.IN1
+Ent[1] => And0.IN1
+Ent[1] => And1.IN1
+Ent[1] => And5.IN0
+Ent[1] => And8.IN0
+Ent[2] => And1.IN2
+Ent[2] => And2.IN1
+Ent[2] => And4.IN1
+Ent[2] => And5.IN1
+Ent[2] => And9.IN2
+Ent[2] => And0.IN2
+Ent[2] => And3.IN2
+Ent[2] => Or3.IN1
+Ent[2] => And7.IN1
+Ent[2] => And8.IN1
+Ent[3] => And0.IN3
+Ent[3] => And7.IN2
+Ent[3] => And8.IN2
+
+
+|main|SegmentsDisplay:Disp0DEZ
+a <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+b <= And2.DB_MAX_OUTPUT_PORT_TYPE
+c <= And3.DB_MAX_OUTPUT_PORT_TYPE
+d <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+e <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+f <= Or4.DB_MAX_OUTPUT_PORT_TYPE
+g <= Or5.DB_MAX_OUTPUT_PORT_TYPE
+Ent[0] => And0.IN0
+Ent[0] => Xor0.IN0
+Ent[0] => Xnor0.IN0
+Ent[0] => Or2.IN1
+Ent[0] => Or3.IN0
+Ent[0] => And7.IN0
+Ent[0] => And9.IN0
+Ent[0] => And1.IN0
+Ent[0] => And3.IN0
+Ent[1] => Xor0.IN1
+Ent[1] => And3.IN1
+Ent[1] => Xnor0.IN1
+Ent[1] => And6.IN1
+Ent[1] => And9.IN1
+Ent[1] => And0.IN1
+Ent[1] => And1.IN1
+Ent[1] => And5.IN0
+Ent[1] => And8.IN0
+Ent[2] => And1.IN2
+Ent[2] => And2.IN1
+Ent[2] => And4.IN1
+Ent[2] => And5.IN1
+Ent[2] => And9.IN2
+Ent[2] => And0.IN2
+Ent[2] => And3.IN2
+Ent[2] => Or3.IN1
+Ent[2] => And7.IN1
+Ent[2] => And8.IN1
+Ent[3] => And0.IN3
+Ent[3] => And7.IN2
+Ent[3] => And8.IN2
+
+
+|main|DoubleDabble:ConversorG
+Unidades[0] <= Controle:CTRLUNI7.S
+Unidades[1] <= Controle:CTRLUNI7.S
+Unidades[2] <= Controle:CTRLUNI7.S
+Unidades[3] <= Controle:CTRLUNI7.S
+Dezenas[0] <= Controle:CTRLDEZ7.S
+Dezenas[1] <= Controle:CTRLDEZ7.S
+Dezenas[2] <= Controle:CTRLDEZ7.S
+Dezenas[3] <= Controle:CTRLDEZ7.S
+Binary[0] => Binary[0].IN2
+Binary[1] => Binary[1].IN3
+Binary[2] => Binary[2].IN3
+Binary[3] => Binary[3].IN3
+Binary[4] => Binary[4].IN3
+Binary[5] => Binary[5].IN3
+Binary[6] => Binary[6].IN3
+Binary[7] => Binary[7].IN3
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI0
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI0|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI0|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI0|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI0|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:UNI0
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLUNI0
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI1
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI1|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI1|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI1|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI1|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:UNI1
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLUNI1
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI2
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI2|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI2|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI2|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI2|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:UNI2
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLUNI2
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI3
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI3|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI3|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI3|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI3|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:UNI3
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLUNI3
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI4
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI4|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI4|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI4|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI4|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:UNI4
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLUNI4
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI5
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI5|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI5|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI5|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI5|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:UNI5
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLUNI5
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI6
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI6|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI6|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI6|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI6|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:UNI6
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLUNI6
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI7
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI7|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI7|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI7|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:AUNI7|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLUNI7
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ0
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ0|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ0|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ0|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ0|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:DEZ0
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLDEZ0
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ1
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ1|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ1|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ1|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ1|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:DEZ1
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLDEZ1
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ2
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ2|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ2|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ2|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ2|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:DEZ2
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLDEZ2
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ3
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ3|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ3|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ3|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ3|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:DEZ3
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLDEZ3
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ4
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ4|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ4|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ4|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ4|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:DEZ4
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLDEZ4
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ5
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ5|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ5|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ5|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ5|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:DEZ5
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLDEZ5
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ6
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ6|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ6|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ6|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ6|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Comparador:DEZ6
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLDEZ6
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ7
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ7|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ7|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ7|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Adder4Bits:ADEZ7|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorG|Controle:CTRLDEZ7
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|SegmentsDisplay:Disp1UNI
+a <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+b <= And2.DB_MAX_OUTPUT_PORT_TYPE
+c <= And3.DB_MAX_OUTPUT_PORT_TYPE
+d <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+e <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+f <= Or4.DB_MAX_OUTPUT_PORT_TYPE
+g <= Or5.DB_MAX_OUTPUT_PORT_TYPE
+Ent[0] => And0.IN0
+Ent[0] => Xor0.IN0
+Ent[0] => Xnor0.IN0
+Ent[0] => Or2.IN1
+Ent[0] => Or3.IN0
+Ent[0] => And7.IN0
+Ent[0] => And9.IN0
+Ent[0] => And1.IN0
+Ent[0] => And3.IN0
+Ent[1] => Xor0.IN1
+Ent[1] => And3.IN1
+Ent[1] => Xnor0.IN1
+Ent[1] => And6.IN1
+Ent[1] => And9.IN1
+Ent[1] => And0.IN1
+Ent[1] => And1.IN1
+Ent[1] => And5.IN0
+Ent[1] => And8.IN0
+Ent[2] => And1.IN2
+Ent[2] => And2.IN1
+Ent[2] => And4.IN1
+Ent[2] => And5.IN1
+Ent[2] => And9.IN2
+Ent[2] => And0.IN2
+Ent[2] => And3.IN2
+Ent[2] => Or3.IN1
+Ent[2] => And7.IN1
+Ent[2] => And8.IN1
+Ent[3] => And0.IN3
+Ent[3] => And7.IN2
+Ent[3] => And8.IN2
+
+
+|main|SegmentsDisplay:Disp1DEZ
+a <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+b <= And2.DB_MAX_OUTPUT_PORT_TYPE
+c <= And3.DB_MAX_OUTPUT_PORT_TYPE
+d <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+e <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+f <= Or4.DB_MAX_OUTPUT_PORT_TYPE
+g <= Or5.DB_MAX_OUTPUT_PORT_TYPE
+Ent[0] => And0.IN0
+Ent[0] => Xor0.IN0
+Ent[0] => Xnor0.IN0
+Ent[0] => Or2.IN1
+Ent[0] => Or3.IN0
+Ent[0] => And7.IN0
+Ent[0] => And9.IN0
+Ent[0] => And1.IN0
+Ent[0] => And3.IN0
+Ent[1] => Xor0.IN1
+Ent[1] => And3.IN1
+Ent[1] => Xnor0.IN1
+Ent[1] => And6.IN1
+Ent[1] => And9.IN1
+Ent[1] => And0.IN1
+Ent[1] => And1.IN1
+Ent[1] => And5.IN0
+Ent[1] => And8.IN0
+Ent[2] => And1.IN2
+Ent[2] => And2.IN1
+Ent[2] => And4.IN1
+Ent[2] => And5.IN1
+Ent[2] => And9.IN2
+Ent[2] => And0.IN2
+Ent[2] => And3.IN2
+Ent[2] => Or3.IN1
+Ent[2] => And7.IN1
+Ent[2] => And8.IN1
+Ent[3] => And0.IN3
+Ent[3] => And7.IN2
+Ent[3] => And8.IN2
+
+
+|main|DoubleDabble:ConversorGDZ
+Unidades[0] <= Controle:CTRLUNI7.S
+Unidades[1] <= Controle:CTRLUNI7.S
+Unidades[2] <= Controle:CTRLUNI7.S
+Unidades[3] <= Controle:CTRLUNI7.S
+Dezenas[0] <= Controle:CTRLDEZ7.S
+Dezenas[1] <= Controle:CTRLDEZ7.S
+Dezenas[2] <= Controle:CTRLDEZ7.S
+Dezenas[3] <= Controle:CTRLDEZ7.S
+Binary[0] => Binary[0].IN2
+Binary[1] => Binary[1].IN3
+Binary[2] => Binary[2].IN3
+Binary[3] => Binary[3].IN3
+Binary[4] => Binary[4].IN3
+Binary[5] => Binary[5].IN3
+Binary[6] => Binary[6].IN3
+Binary[7] => Binary[7].IN3
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI0
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI0|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI0|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI0|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI0|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:UNI0
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLUNI0
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI1
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI1|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI1|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI1|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI1|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:UNI1
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLUNI1
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI2
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI2|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI2|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI2|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI2|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:UNI2
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLUNI2
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI3
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI3|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI3|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI3|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI3|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:UNI3
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLUNI3
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI4
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI4|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI4|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI4|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI4|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:UNI4
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLUNI4
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI5
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI5|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI5|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI5|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI5|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:UNI5
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLUNI5
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI6
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI6|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI6|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI6|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI6|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:UNI6
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLUNI6
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI7
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI7|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI7|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI7|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:AUNI7|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLUNI7
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ0
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ0|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ0|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ0|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ0|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:DEZ0
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLDEZ0
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ1
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ1|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ1|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ1|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ1|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:DEZ1
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLDEZ1
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ2
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ2|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ2|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ2|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ2|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:DEZ2
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLDEZ2
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ3
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ3|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ3|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ3|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ3|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:DEZ3
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLDEZ3
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ4
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ4|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ4|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ4|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ4|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:DEZ4
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLDEZ4
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ5
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ5|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ5|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ5|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ5|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:DEZ5
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLDEZ5
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ6
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ6|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ6|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ6|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ6|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Comparador:DEZ6
+S <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => Or0.IN0
+A[1] => Or0.IN1
+A[2] => And0.IN1
+A[3] => Or1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLDEZ6
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ7
+S[0] <= Adder:A0.S
+S[1] <= Adder:A1.S
+S[2] <= Adder:A2.S
+S[3] <= Adder:A3.S
+Cout <= Adder:A3.Cout
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+B[0] => B[0].IN1
+B[1] => B[1].IN1
+B[2] => B[2].IN1
+B[3] => B[3].IN1
+Cin => Cin.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ7|Adder:A0
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ7|Adder:A1
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ7|Adder:A2
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Adder4Bits:ADEZ7|Adder:A3
+S <= Xor1.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+A => Xor0.IN0
+A => And0.IN0
+B => Xor0.IN1
+B => And0.IN1
+Cin => And1.IN1
+Cin => Xor1.IN1
+
+
+|main|DoubleDabble:ConversorGDZ|Controle:CTRLDEZ7
+S[0] <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Or3.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => And0.IN0
+A[1] => And1.IN0
+A[2] => And2.IN0
+A[3] => And3.IN0
+B[0] => And4.IN0
+B[1] => And5.IN0
+B[2] => And6.IN0
+B[3] => And7.IN0
+Op => And4.IN1
+Op => And5.IN1
+Op => And6.IN1
+Op => And7.IN1
+Op => And0.IN1
+Op => And1.IN1
+Op => And2.IN1
+Op => And3.IN1
+
+
+|main|SegmentsDisplay:Disp2UNI
+a <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+b <= And2.DB_MAX_OUTPUT_PORT_TYPE
+c <= And3.DB_MAX_OUTPUT_PORT_TYPE
+d <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+e <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+f <= Or4.DB_MAX_OUTPUT_PORT_TYPE
+g <= Or5.DB_MAX_OUTPUT_PORT_TYPE
+Ent[0] => And0.IN0
+Ent[0] => Xor0.IN0
+Ent[0] => Xnor0.IN0
+Ent[0] => Or2.IN1
+Ent[0] => Or3.IN0
+Ent[0] => And7.IN0
+Ent[0] => And9.IN0
+Ent[0] => And1.IN0
+Ent[0] => And3.IN0
+Ent[1] => Xor0.IN1
+Ent[1] => And3.IN1
+Ent[1] => Xnor0.IN1
+Ent[1] => And6.IN1
+Ent[1] => And9.IN1
+Ent[1] => And0.IN1
+Ent[1] => And1.IN1
+Ent[1] => And5.IN0
+Ent[1] => And8.IN0
+Ent[2] => And1.IN2
+Ent[2] => And2.IN1
+Ent[2] => And4.IN1
+Ent[2] => And5.IN1
+Ent[2] => And9.IN2
+Ent[2] => And0.IN2
+Ent[2] => And3.IN2
+Ent[2] => Or3.IN1
+Ent[2] => And7.IN1
+Ent[2] => And8.IN1
+Ent[3] => And0.IN3
+Ent[3] => And7.IN2
+Ent[3] => And8.IN2
+
+
+|main|SegmentsDisplay:Disp2DEZ
+a <= Or0.DB_MAX_OUTPUT_PORT_TYPE
+b <= And2.DB_MAX_OUTPUT_PORT_TYPE
+c <= And3.DB_MAX_OUTPUT_PORT_TYPE
+d <= Or1.DB_MAX_OUTPUT_PORT_TYPE
+e <= Or2.DB_MAX_OUTPUT_PORT_TYPE
+f <= Or4.DB_MAX_OUTPUT_PORT_TYPE
+g <= Or5.DB_MAX_OUTPUT_PORT_TYPE
+Ent[0] => And0.IN0
+Ent[0] => Xor0.IN0
+Ent[0] => Xnor0.IN0
+Ent[0] => Or2.IN1
+Ent[0] => Or3.IN0
+Ent[0] => And7.IN0
+Ent[0] => And9.IN0
+Ent[0] => And1.IN0
+Ent[0] => And3.IN0
+Ent[1] => Xor0.IN1
+Ent[1] => And3.IN1
+Ent[1] => Xnor0.IN1
+Ent[1] => And6.IN1
+Ent[1] => And9.IN1
+Ent[1] => And0.IN1
+Ent[1] => And1.IN1
+Ent[1] => And5.IN0
+Ent[1] => And8.IN0
+Ent[2] => And1.IN2
+Ent[2] => And2.IN1
+Ent[2] => And4.IN1
+Ent[2] => And5.IN1
+Ent[2] => And9.IN2
+Ent[2] => And0.IN2
+Ent[2] => And3.IN2
+Ent[2] => Or3.IN1
+Ent[2] => And7.IN1
+Ent[2] => And8.IN1
+Ent[3] => And0.IN3
+Ent[3] => And7.IN2
+Ent[3] => And8.IN2
+
+

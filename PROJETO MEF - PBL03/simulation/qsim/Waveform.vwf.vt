@@ -1,0 +1,122 @@
+// Copyright (C) 2025  Altera Corporation. All rights reserved.
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and any partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, the Altera Quartus Prime License Agreement,
+// the Altera IP License Agreement, or other applicable license
+// agreement, including, without limitation, that your use is for
+// the sole purpose of programming logic devices manufactured by
+// Altera and sold by Altera or its authorized distributors.  Please
+// refer to the Altera Software License Subscription Agreements 
+// on the Quartus Prime software download page.
+
+// *****************************************************************************
+// This file contains a Verilog test bench with test vectors .The test vectors  
+// are exported from a vector file in the Quartus Waveform Editor and apply to  
+// the top level entity of the current Quartus project .The user can use this   
+// testbench to simulate his design using a third-party simulation tool .       
+// *****************************************************************************
+// Generated on "11/13/2025 21:32:49"
+                                                                                
+// Verilog Test Bench (with test vectors) for design :                          DoubleDabble
+// 
+// Simulation tool : 3rd Party
+// 
+
+`timescale 1 ps/ 1 ps
+module DoubleDabble_vlg_vec_tst();
+// constants                                           
+// general purpose registers
+reg [7:0] Binary;
+// wires                                               
+wire [3:0] Dezenas;
+wire [3:0] TempDEZ0;
+wire [3:0] TempDEZ1;
+wire [3:0] TempDEZ2;
+wire [3:0] TempDEZ3;
+wire [3:0] TempDEZ4;
+wire [3:0] TempDEZ5;
+wire [3:0] TempDEZ6;
+wire [3:0] TempDEZ7;
+wire [3:0] TempUNI0;
+wire [3:0] TempUNI1;
+wire [3:0] TempUNI2;
+wire [3:0] TempUNI3;
+wire [3:0] TempUNI4;
+wire [3:0] TempUNI5;
+wire [3:0] TempUNI6;
+wire [3:0] TempUNI7;
+wire [3:0] Unidades;
+
+// assign statements (if any)                          
+DoubleDabble i1 (
+// port map - connection between master ports and signals/registers   
+	.Binary(Binary),
+	.Dezenas(Dezenas),
+	.TempDEZ0(TempDEZ0),
+	.TempDEZ1(TempDEZ1),
+	.TempDEZ2(TempDEZ2),
+	.TempDEZ3(TempDEZ3),
+	.TempDEZ4(TempDEZ4),
+	.TempDEZ5(TempDEZ5),
+	.TempDEZ6(TempDEZ6),
+	.TempDEZ7(TempDEZ7),
+	.TempUNI0(TempUNI0),
+	.TempUNI1(TempUNI1),
+	.TempUNI2(TempUNI2),
+	.TempUNI3(TempUNI3),
+	.TempUNI4(TempUNI4),
+	.TempUNI5(TempUNI5),
+	.TempUNI6(TempUNI6),
+	.TempUNI7(TempUNI7),
+	.Unidades(Unidades)
+);
+initial 
+begin 
+#1000000 $finish;
+end 
+// Binary[ 7 ]
+initial
+begin
+	Binary[7] = 1'b0;
+end 
+// Binary[ 6 ]
+initial
+begin
+	Binary[6] = 1'b1;
+end 
+// Binary[ 5 ]
+initial
+begin
+	Binary[5] = 1'b1;
+end 
+// Binary[ 4 ]
+initial
+begin
+	Binary[4] = 1'b0;
+end 
+// Binary[ 3 ]
+initial
+begin
+	Binary[3] = 1'b0;
+end 
+// Binary[ 2 ]
+initial
+begin
+	Binary[2] = 1'b0;
+end 
+// Binary[ 1 ]
+initial
+begin
+	Binary[1] = 1'b1;
+end 
+// Binary[ 0 ]
+initial
+begin
+	Binary[0] = 1'b1;
+end 
+endmodule
+

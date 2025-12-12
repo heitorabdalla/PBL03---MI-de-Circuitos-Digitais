@@ -1,0 +1,55 @@
+module ContadorDecrescente(
+	input pulso,
+	input clk,
+	input PL,
+	input [6:0]P,
+	output [6:0]S
+);
+	
+	// CORRIGINDO O BOTAO COM O DEBOUNCER:
+	wire botao;
+	Debouncer Dbnc(.clk(clk), .btn_in(pulso), .btn_out(botao));
+
+	
+	// LOGICA:	
+	wire VCC;
+	or (VCC, 1);
+	
+	wire [6:0]PreNAND;
+	nand (PreNAND[0], PL, P[0]);
+	nand (PreNAND[1], PL, P[1]);
+	nand (PreNAND[2], PL, P[2]);
+	nand (PreNAND[3], PL, P[3]);
+	nand (PreNAND[4], PL, P[4]);
+	nand (PreNAND[5], PL, P[5]);
+	nand (PreNAND[6], PL, P[6]);
+	
+	
+	wire [6:0]notP;
+	wire [6:0]ClrNAND;
+	nand (ClrNAND[0], PL, notP[0]);
+	nand (ClrNAND[1], PL, notP[1]);
+	nand (ClrNAND[2], PL, notP[2]);
+	nand (ClrNAND[3], PL, notP[3]);
+	nand (ClrNAND[4], PL, notP[4]);
+	nand (ClrNAND[5], PL, notP[5]);
+	nand (ClrNAND[6], PL, notP[6]);
+	
+
+	wire [4:0]ANDJK;
+	wire [6:0]Q_BARJK;
+	and AND0(ANDJK[0], Q_BARJK[0], Q_BARJK[1]);
+	and AND1(ANDJK[1], ANDJK[0], Q_BARJK[0]);
+	and AND2(ANDJK[2], ANDJK[1], Q_BARJK[2]);
+	and AND3(ANDJK[3], ANDJK[2], Q_BARJK[3]);
+	and AND4(ANDJK[4], ANDJK[3], Q_BARJK[4]);
+	
+	
+	FlipFlopJK FFJK0(.CLK(botao), .J(VCC), .K(VCC), .PRE(PreNAND[0]), .CLR(ClrNAND[0]), .Q(S[0]), .Q_BAR(Q_BARJK[0]));
+	FlipFlopJK FFJK1(.CLK(botao), .J(Q_BARJK[0]), .K(Q_BARJK[0]), .PRE(PreNAND[1]), .CLR(ClrNAND[1]), .Q(S[1]), .Q_BAR(Q_BARJK[1]));
+	FlipFlopJK FFJK2(.CLK(botao), .J(ANDJK[0]), .K(ANDJK[0]), .PRE(PreNAND[2]), .CLR(ClrNAND[2]), .Q(S[2]), .Q_BAR(Q_BARJK[2]));
+	FlipFlopJK FFJK3(.CLK(botao), .J(ANDJK[1]), .K(ANDJK[1]), .PRE(PreNAND[3]), .CLR(ClrNAND[3]), .Q(S[3]), .Q_BAR(Q_BARJK[3]));
+	FlipFlopJK FFJK4(.CLK(botao), .J(ANDJK[2]), .K(ANDJK[2]), .PRE(PreNAND[4]), .CLR(ClrNAND[4]), .Q(S[4]), .Q_BAR(Q_BARJK[4]));
+	FlipFlopJK FFJK5(.CLK(botao), .J(ANDJK[3]), .K(ANDJK[3]), .PRE(PreNAND[5]), .CLR(ClrNAND[5]), .Q(S[5]), .Q_BAR(Q_BARJK[5]));
+	FlipFlopJK FFJK6(.CLK(botao), .J(ANDJK[4]), .K(ANDJK[4]), .PRE(PreNAND[6]), .CLR(ClrNAND[6]), .Q(S[6]), .Q_BAR(Q_BARJK[6]));
+endmodule
